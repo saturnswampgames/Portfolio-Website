@@ -1,16 +1,8 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# SaurabhOS — Interactive portfolio homepage (draft)
+Fresh React + TypeScript / Vite prototype. The old portfolio design is not reused.
+ 
+Run: `npm install` then `npm run dev`. Run `npm run build` for the static output in `dist/`. For future project additions, edit `src/projects.ts` (content, category, image, and approved link). 
+ 
+Homepage includes a responsive workspace shell, theme toggle, project folders with accessible archive/filter/search, selected project carousel, profile, fixed dock, curated process Q&A, a small collectible-token quest, and studio contact link. Full personal case study pages, CV, and additional personal art galleries are intentionally not built yet.
+ 
+Images are from the existing public Saurabh Setia and Social Buddy Studios portfolio sites for this review draft. Confirm project attribution, profile copy, portfolio images, and final contact information before replacing the live portfolio. No external analytics or backend.
